@@ -14,6 +14,9 @@ body {
 	overflow: hidden;
 	background: #2a66d6;
 	font-family: "Press Start 2P", monospace;
+	-webkit-user-select: none;
+	user-select: none;
+	-webkit-touch-callout: none;
 }
 
 .stage {
