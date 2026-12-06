@@ -474,7 +474,7 @@ body {
 	padding: 0;
 	border: 0;
 }
-@media (hover: none) and (pointer: coarse) {
+@media (any-pointer: coarse) {
 	.message-box--world {
 		display: none;
 	}
