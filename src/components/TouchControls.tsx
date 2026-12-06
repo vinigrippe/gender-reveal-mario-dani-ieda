@@ -88,9 +88,9 @@ export function TouchControls({ input }: { input: InputRef }) {
 							aria-label={`jump ${label}`}
 							className={`snes-btn snes-btn--${label.toLowerCase()}`}
 							onPointerDown={jump(true)}
-							onPointerUp={jump(false)}
-							onPointerCancel={jump(false)}
-							onLostPointerCapture={jump(false)}
+							onPointerUp={jump(true)}
+							onPointerCancel={jump(true)}
+							onLostPointerCapture={jump(true)}
 						>
 							<span className="snes-btn__label">{label}</span>
 						</button>
