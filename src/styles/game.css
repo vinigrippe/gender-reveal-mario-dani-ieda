@@ -506,24 +506,29 @@ body {
 	bottom: calc(12px + env(safe-area-inset-bottom));
 	width: 420px;
 	height: 176px;
-	transform: translateX(-50%) scale(var(--pad-scale, 0.8));
+ transform: translateX(-50%) scale(var(--pad-scale, 1));
 	transform-origin: bottom center;
 	filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.45));
 	pointer-events: auto;
 }
-@media (max-width: 400px) {
+@media (max-width: 430px) {
 	.snes-pad {
-		--pad-scale: 0.7;
+		--pad-scale: 0.88;
+	}
+}
+@media (max-width: 370px) {
+	.snes-pad {
+		--pad-scale: 0.8;
 	}
 }
 @media (max-width: 340px) {
 	.snes-pad {
-		--pad-scale: 0.62;
+		--pad-scale: 0.72;
 	}
 }
 @media (orientation: landscape) and (max-height: 500px) {
 	.snes-pad {
-		--pad-scale: 0.55;
+		--pad-scale: 0.7;
 	}
 }
 .snes-pad::before,
@@ -660,8 +665,8 @@ body {
 }
 .snes-btn {
 	position: absolute;
-	width: 32px;
-	height: 32px;
+	width: 40px;
+	height: 40px;
 	padding: 0;
 	border: 0;
 	border-radius: 50%;
