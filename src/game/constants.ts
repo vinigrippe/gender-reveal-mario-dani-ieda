@@ -12,7 +12,7 @@ export const BOX_SPACING = 115;
 
 export const MAX_SCALE = 1.05;
 
-export const WORD = ["M", "E", "N", "I", "N", "O"] as const;
+export const WORD = ["M", "E", "N", "I", "N", "A"] as const;
 export const SPECIAL_INDEX = WORD.length - 1;
 
 export const FAKE_LETTER = "E";
